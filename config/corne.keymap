@@ -85,10 +85,10 @@
             //                    |     |     |    |                  |     |     |     |
 
             bindings = <
-&kp ESC    &kp LS(F1)      &kp AT_SIGN      &kp HASH        &kp DOLLAR            &kp PERCENT              &kp PLUS   &kp ASTERISK  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp SLASH         &kp BSPC
-&kp TAB    &kp CARET       &kp AMPERSAND    &kp UNDERSCORE  &kp SQT               &kp LS(DOUBLE_QUOTES)    &kp MINUS  &kp EQUAL     &kp LBKT              &kp RBKT               &kp RS(QUESTION)  &kp GRAVE
-&kp LSHFT  &kp LEFT_BRACE  &kp RIGHT_BRACE  &kp LESS_THAN   &kp RS(GREATER_THAN)  &kp PIPE                 &kp SEMI   &kp COLON     &kp COMMA             &kp DOT                &kp BACKSLASH     &kp RSHFT
-                                            &kp LCTRL       &to 0                 &kp SPACE                &kp RET    &to 0         &kp RCTRL
+&kp ESC    &kp RS(EXCLAMATION)  &kp AT_SIGN      &kp HASH        &kp DOLLAR            &kp PERCENT              &kp PLUS   &kp ASTERISK  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp SLASH         &kp BSPC
+&kp TAB    &kp CARET            &kp AMPERSAND    &kp UNDERSCORE  &kp SQT               &kp LS(DOUBLE_QUOTES)    &kp MINUS  &kp EQUAL     &kp LBKT              &kp RBKT               &kp RS(QUESTION)  &kp GRAVE
+&kp LSHFT  &kp LEFT_BRACE       &kp RIGHT_BRACE  &kp LESS_THAN   &kp RS(GREATER_THAN)  &kp PIPE                 &kp SEMI   &kp COLON     &kp COMMA             &kp DOT                &kp BACKSLASH     &kp RSHFT
+                                                 &kp LCTRL       &to 0                 &kp SPACE                &kp RET    &to 0         &kp RCTRL
             >;
         };
 
