@@ -43,6 +43,66 @@
             bindings = <&kp CAPS>;
             key-positions = <37 36 38>;
         };
+
+        enter {
+            bindings = <&kp ENTER>;
+            key-positions = <16 15 14>;
+        };
+
+        space {
+            bindings = <&kp SPACE>;
+            key-positions = <19 20 21>;
+        };
+
+        dot {
+            bindings = <&kp DOT>;
+            key-positions = <16 19>;
+        };
+
+        comma {
+            bindings = <&kp COMMA>;
+            key-positions = <20 15>;
+        };
+
+        dotcomma {
+            bindings = <&kp SEMICOLON>;
+            key-positions = <14 21>;
+        };
+
+        sq {
+            bindings = <&kp SINGLE_QUOTE>;
+            key-positions = <13 22>;
+        };
+
+        lb {
+            bindings = <&kp LEFT_BRACKET>;
+            key-positions = <14 13 19>;
+        };
+
+        rb {
+            bindings = <&kp RIGHT_BRACKET>;
+            key-positions = <14 13 20>;
+        };
+
+        ep {
+            bindings = <&kp EQUAL>;
+            key-positions = <14 13 21>;
+        };
+
+        slash {
+            bindings = <&kp SLASH>;
+            key-positions = <14 13 19 20>;
+        };
+
+        bksl {
+            bindings = <&kp BACKSLASH>;
+            key-positions = <14 13 20 21>;
+        };
+
+        minus {
+            bindings = <&kp MINUS>;
+            key-positions = <14 13 22>;
+        };
     };
 
     keymap {
