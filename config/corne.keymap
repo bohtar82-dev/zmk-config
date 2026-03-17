@@ -161,5 +161,14 @@
                            &kp LCTRL  &to 0    &kp SPACE    &kp ENTER   &to 0                 &kp RCTRL
             >;
         };
+
+        layer_accord {
+            bindings = <
+&trans  &trans  &trans  &trans     &trans  &trans       &trans     &trans  &trans     &trans  &trans  &trans
+&trans  &kp E   &kp T   &kp A      &kp O   &trans       &trans     &kp H   &kp S      &kp N   &kp I   &trans
+&trans  &trans  &trans  &trans     &trans  &trans       &trans     &trans  &trans     &trans  &trans  &trans
+                        &kp LSHFT  &kp N1  &kp LCTRL    &kp RCTRL  &kp N2  &kp RSHFT
+            >;
+        };
     };
 };
