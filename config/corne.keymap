@@ -47,61 +47,73 @@
         enter {
             bindings = <&kp ENTER>;
             key-positions = <16 15 14>;
+            layers = <4>;
         };
 
         space {
             bindings = <&kp SPACE>;
             key-positions = <19 20 21>;
+            layers = <4>;
         };
 
         dot {
             bindings = <&kp DOT>;
             key-positions = <16 19>;
+            layers = <4>;
         };
 
         comma {
             bindings = <&kp COMMA>;
             key-positions = <20 15>;
+            layers = <4>;
         };
 
         dotcomma {
             bindings = <&kp SEMICOLON>;
             key-positions = <14 21>;
+            layers = <4>;
         };
 
         sq {
             bindings = <&kp SINGLE_QUOTE>;
             key-positions = <13 22>;
+            layers = <4>;
         };
 
         lb {
             bindings = <&kp LEFT_BRACKET>;
             key-positions = <14 13 19>;
+            layers = <4>;
         };
 
         rb {
             bindings = <&kp RIGHT_BRACKET>;
             key-positions = <14 13 20>;
+            layers = <4>;
         };
 
         ep {
             bindings = <&kp EQUAL>;
             key-positions = <14 13 21>;
+            layers = <4>;
         };
 
         slash {
             bindings = <&kp SLASH>;
             key-positions = <14 13 19 20>;
+            layers = <4>;
         };
 
         bksl {
             bindings = <&kp BACKSLASH>;
             key-positions = <14 13 20 21>;
+            layers = <4>;
         };
 
         minus {
             bindings = <&kp MINUS>;
             key-positions = <14 13 22>;
+            layers = <4>;
         };
     };
 
