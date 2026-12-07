@@ -91,14 +91,14 @@
             //                    |     |     |    |                  |     |     |     |
 
             bindings = <
-&kp ESC    &kp RS(EXCLAMATION)  &kp AT_SIGN      &kp HASH        &kp DOLLAR            &kp PERCENT              &kp AMPERSAND  &kp ASTERISK     &kp UNDERSCORE  &kp QUESTION  &kp SLASH         &kp BSPC
+&kp ESC    &kp RS(EXCLAMATION)  &kp AT_SIGN      &kp HASH        &kp DOLLAR            &kp PERCENT              &kp AMPERSAND  &kp ASTERISK     &kp UNDERSCORE  &kp QUESTION  &kp PLUS          &kp BSPC
 &kp TAB    &kp CARET            &kp AMPERSAND    &kp UNDERSCORE  &kp SQT               &kp LS(DOUBLE_QUOTES)    &kp DOLLAR     &kp EXCLAMATION  &kp CARET       &kp MINUS     &kp RS(QUESTION)  &kp GRAVE
 &kp LSHFT  &kp LEFT_BRACE       &kp RIGHT_BRACE  &kp LESS_THAN   &kp RS(GREATER_THAN)  &kp PIPE                 &kp SEMI       &kp AT_SIGN      &kp COMMA       &kp EQUAL     &kp BACKSLASH     &kp RSHFT
                                                  &kp LCTRL       &to 0                 &kp SPACE                &kp RET        &to 0            &kp RCTRL
             >;
         };
 
-        layer_symbols {
+        layer_braces {
             bindings = <
 &trans  &trans  &trans  &trans  &trans  &trans    &kp LC(SEMICOLON)  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &trans         &trans            &trans
 &trans  &trans  &trans  &trans  &trans  &trans    &kp COLON          &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &trans         &trans            &trans
@@ -109,10 +109,10 @@
 
         layer_fn {
             bindings = <
-&kp ESC    &kp F1  &kp F2  &kp F3     &kp F4   &kp F5       &kp F7     &kp F8  &kp F9     &kp F10  &trans  &kp BSPC
-&kp TAB    &kp F6  &kp F7  &kp F8     &kp F9   &kp F10      &kp F4     &kp F5  &kp F6     &kp F11  &trans  &trans
-&kp LSHFT  &trans  &trans  &kp LALT   &kp F11  &kp F12      &kp F1     &kp F2  &kp F3     &kp F12  &trans  &kp RSHFT
-                           &kp LCTRL  &to 0    &kp SPACE    &kp ENTER  &to 0   &kp RCTRL
+&kp ESC    &trans  &trans  &trans     &trans  &trans       &kp F7     &kp F8  &kp F9     &kp F10  &trans  &kp BSPC
+&kp TAB    &trans  &trans  &trans     &trans  &trans       &kp F4     &kp F5  &kp F6     &kp F11  &trans  &trans
+&kp LSHFT  &trans  &trans  &trans     &trans  &trans       &kp F1     &kp F2  &kp F3     &kp F12  &trans  &kp RSHFT
+                           &kp LCTRL  &to 0   &kp SPACE    &kp ENTER  &to 0   &kp RCTRL
             >;
         };
     };
