@@ -6,7 +6,6 @@
 
 #include <behaviors.dtsi>
 #include <dt-bindings/zmk/keys.h>
-#include <dt-bindings/zmk/pointing.h>
 
 / {
     behaviors {
@@ -39,8 +38,8 @@
             key-positions = <16 15>;
         };
 
-        to_layer_braces {
-            bindings = <&mo 3>;
+        to_layer_symbol {
+            bindings = <&mo 2>;
             key-positions = <28 27>;
         };
 
@@ -67,6 +66,11 @@
         rigth_brace {
             bindings = <&kp RIGHT_BRACKET>;
             key-positions = <19 8>;
+        };
+
+        to_layer_braces {
+            bindings = <&mo 3>;
+            key-positions = <28 27>;
         };
     };
 
@@ -96,14 +100,14 @@
             //                     | GUI |     | ALT/ENT |   | HYPER/SPACE | BKSP |    |
 
             bindings = <
-&kp ESC    &kp HOME  &kp PAGE_UP    &kp UP          &kp PG_UP  &kp DELETE         &kp N7   &kp N8  &kp N9     &kp N0     &kp UNDERSCORE  &kp BACKSPACE
-&kp TAB    &kp END   &kp LEFT       &kp DOWN_ARROW  &kp RIGHT  &kp PRINTSCREEN    &kp N4   &kp N5  &kp N6     &kp COMMA  &kp FSLH        &kp BSLH
-&kp LSHFT  &kp LGUI  &kp PAGE_DOWN  &kp LALT        &mkp MB1   &kp Q              &kp N1   &kp N2  &kp N3     &kp DOT    &kp MINUS       &kp RSHFT
-                                    &kp LCTRL       &to 0      &kp SPACE          &kp RET  &mo 2   &kp RCTRL
+&kp ESC    &kp HOME      &kp HOME  &kp UP          &kp PG_UP      &kp DELETE         &kp N7   &kp N8  &kp N9     &kp N0     &kp UNDERSCORE  &kp BACKSPACE
+&kp TAB    &kp LEFT_WIN  &kp LEFT  &kp DOWN_ARROW  &kp RIGHT      &kp PRINTSCREEN    &kp N4   &kp N5  &kp N6     &kp COMMA  &kp FSLH        &kp BSLH
+&kp LSHFT  &kp END       &kp END   &kp LALT        &kp PAGE_DOWN  &kp Q              &kp N1   &kp N2  &kp N3     &kp DOT    &kp MINUS       &kp RSHFT
+                                   &kp LCTRL       &to 0          &kp SPACE          &kp RET  &mo 2   &kp RCTRL
             >;
         };
 
-        layer_sm {
+        layer_symbol {
             // -----------------------------------------------------------------------------------------
             // |       |  F1  |  F2  |  F3  |  F4  |  F5 |            |  F6  |  F7  |  F8  |  F9  |  F10  |   |
             // |       | Prev | Next | Vol - | Vol + | Play/Pause |   |      | LFT | DWN |  UP | RGT |     |     |
@@ -111,10 +115,10 @@
             //                    |     |     |    |                  |     |     |     |
 
             bindings = <
-&kp ESC    &kp RS(EXCLAMATION)  &kp AT_SIGN      &kp HASH        &kp DOLLAR            &kp PERCENT              &kp AMPERSAND  &kp ASTERISK     &kp UNDERSCORE  &kp QUESTION  &kp PLUS          &kp BSPC
-&kp TAB    &kp CARET            &kp AMPERSAND    &kp UNDERSCORE  &kp SQT               &kp LS(DOUBLE_QUOTES)    &kp DOLLAR     &kp EXCLAMATION  &kp CARET       &kp MINUS     &kp RS(QUESTION)  &kp GRAVE
-&kp LSHFT  &kp LEFT_BRACE       &kp RIGHT_BRACE  &kp LESS_THAN   &kp RS(GREATER_THAN)  &kp PIPE                 &kp SEMI       &kp AT_SIGN      &kp COMMA       &kp EQUAL     &kp BACKSLASH     &kp RSHFT
-                                                 &kp LCTRL       &to 0                 &kp SPACE                &kp RET        &to 0            &kp RCTRL
+&kp ESC    &kp RS(EXCLAMATION)  &kp AT_SIGN      &kp HASH        &kp DOLLAR            &kp PERCENT              &kp AMPERSAND  &kp ASTERISK  &kp UNDERSCORE  &kp QUESTION  &kp MINUS  &kp BSPC
+&kp TAB    &kp CARET            &kp AMPERSAND    &kp UNDERSCORE  &kp SQT               &kp LS(DOUBLE_QUOTES)    &kp DOLLAR     &kp PERCENT   &kp CARET       &kp PLUS      &trans     &trans
+&kp LSHFT  &kp LEFT_BRACE       &kp RIGHT_BRACE  &kp LESS_THAN   &kp RS(GREATER_THAN)  &kp PIPE                 &kp EXCL       &kp AT_SIGN   &kp HASH        &kp EQUAL     &trans     &kp RSHFT
+                                                 &kp LCTRL       &to 0                 &kp SPACE                &kp RET        &to 0         &kp RCTRL
             >;
         };
 
