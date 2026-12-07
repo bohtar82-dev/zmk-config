@@ -155,10 +155,10 @@
 
         layer_fn {
             bindings = <
-&kp ESC    &kp F1  &kp F2  &kp F3     &kp F4   &kp F5       &trans      &kp C_BRIGHTNESS_INC  &kp C_BRIGHTNESS_DEC  &trans  &trans  &kp BSPC
-&kp TAB    &kp F6  &kp F7  &kp F8     &kp F9   &kp F10      &kp K_MUTE  &kp C_VOLUME_UP       &kp C_VOLUME_DOWN     &trans  &trans  &trans
-&kp LSHFT  &trans  &trans  &kp LALT   &kp F11  &kp F12      &trans      &kp LEFT_ALT          &kp RALT              &trans  &trans  &kp RSHFT
-                           &kp LCTRL  &to 0    &kp SPACE    &kp ENTER   &to 0                 &kp RCTRL
+&kp ESC    &kp F1  &kp F2  &kp F3     &kp F4   &kp F5       &kp F7     &kp F8  &kp F9     &kp F10  &trans  &kp BSPC
+&kp TAB    &kp F6  &kp F7  &kp F8     &kp F9   &kp F10      &kp F4     &kp F5  &kp F6     &kp F11  &trans  &trans
+&kp LSHFT  &trans  &trans  &kp LALT   &kp F11  &kp F12      &kp F1     &kp F2  &kp F3     &kp F12  &trans  &kp RSHFT
+                           &kp LCTRL  &to 0    &kp SPACE    &kp ENTER  &to 0   &kp RCTRL
             >;
         };
 
