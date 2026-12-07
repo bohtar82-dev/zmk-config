@@ -115,9 +115,9 @@
             //                    |     |     |    |                  |     |     |     |
 
             bindings = <
-&kp ESC    &kp RS(EXCLAMATION)  &kp AT_SIGN      &kp HASH        &kp DOLLAR            &trans       &kp AMPERSAND  &kp ASTERISK  &kp UNDERSCORE  &kp QUESTION  &kp MINUS  &kp BSPC
-&kp TAB    &kp CARET            &kp AMPERSAND    &kp UNDERSCORE  &kp SQT               &trans       &kp DOLLAR     &kp PERCENT   &kp CARET       &kp PLUS      &trans     &trans
-&kp LSHFT  &kp LEFT_BRACE       &kp RIGHT_BRACE  &kp LESS_THAN   &kp RS(GREATER_THAN)  &trans       &kp EXCL       &kp AT_SIGN   &kp HASH        &kp EQUAL     &trans     &kp RSHFT
+&kp ESC    &kp RS(EXCLAMATION)  &kp AT_SIGN      &kp HASH        &trans                &trans       &kp AMPERSAND  &kp ASTERISK  &kp MINUS  &kp QUESTION  &kp PLUS  &kp BSPC
+&kp TAB    &kp CARET            &kp AMPERSAND    &kp UNDERSCORE  &kp SQT               &trans       &kp DOLLAR     &kp PERCENT   &kp CARET  &kp UNDER     &trans    &trans
+&kp LSHFT  &kp LEFT_BRACE       &kp RIGHT_BRACE  &kp LESS_THAN   &kp RS(GREATER_THAN)  &trans       &kp EXCL       &kp AT_SIGN   &kp HASH   &kp EQUAL     &trans    &kp RSHFT
                                                  &kp LCTRL       &to 0                 &kp SPACE    &kp RET        &to 0         &kp RCTRL
             >;
         };
