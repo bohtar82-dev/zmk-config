@@ -39,14 +39,24 @@
             key-positions = <16 15>;
         };
 
-        to_layer_sm {
-            bindings = <&mo 2>;
+        to_layer_braces {
+            bindings = <&mo 3>;
             key-positions = <28 27>;
         };
 
         to_layer_fn {
             bindings = <&mo 4>;
             key-positions = <16 13>;
+        };
+
+        left_ctrl {
+            bindings = <&kp LEFT_CONTROL>;
+            key-positions = <17 16>;
+        };
+
+        right_ctrl {
+            bindings = <&kp RIGHT_CONTROL>;
+            key-positions = <19 18>;
         };
     };
 
