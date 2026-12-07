@@ -91,9 +91,9 @@
             //                    |     |     |    |                  |     |     |     |
 
             bindings = <
-&kp ESC    &kp RS(EXCLAMATION)  &kp AT_SIGN      &kp HASH        &kp DOLLAR            &kp PERCENT              &kp AMPERSAND  &kp ASTERISK     &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp SLASH         &kp BSPC
-&kp TAB    &kp CARET            &kp AMPERSAND    &kp UNDERSCORE  &kp SQT               &kp LS(DOUBLE_QUOTES)    &kp DOLLAR     &kp EXCLAMATION  &kp CARET             &kp MINUS              &kp RS(QUESTION)  &kp GRAVE
-&kp LSHFT  &kp LEFT_BRACE       &kp RIGHT_BRACE  &kp LESS_THAN   &kp RS(GREATER_THAN)  &kp PIPE                 &kp SEMI       &kp AT_SIGN      &kp COMMA             &kp EQUAL              &kp BACKSLASH     &kp RSHFT
+&kp ESC    &kp RS(EXCLAMATION)  &kp AT_SIGN      &kp HASH        &kp DOLLAR            &kp PERCENT              &kp AMPERSAND  &kp ASTERISK     &kp UNDERSCORE  &kp QUESTION  &kp SLASH         &kp BSPC
+&kp TAB    &kp CARET            &kp AMPERSAND    &kp UNDERSCORE  &kp SQT               &kp LS(DOUBLE_QUOTES)    &kp DOLLAR     &kp EXCLAMATION  &kp CARET       &kp MINUS     &kp RS(QUESTION)  &kp GRAVE
+&kp LSHFT  &kp LEFT_BRACE       &kp RIGHT_BRACE  &kp LESS_THAN   &kp RS(GREATER_THAN)  &kp PIPE                 &kp SEMI       &kp AT_SIGN      &kp COMMA       &kp EQUAL     &kp BACKSLASH     &kp RSHFT
                                                  &kp LCTRL       &to 0                 &kp SPACE                &kp RET        &to 0            &kp RCTRL
             >;
         };
