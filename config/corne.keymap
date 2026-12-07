@@ -24,84 +24,19 @@
     combos {
         compatible = "zmk,combos";
 
-        to_layer_0 {
-            bindings = <&to 1>;
-            key-positions = <37 36>;
-        };
-
-        to_layer_2 {
-            bindings = <&to 2>;
-            key-positions = <40 41>;
-        };
-
-        to_layer_3 {
-            bindings = <&to 3>;
-            key-positions = <39 40 41>;
-        };
-
-        caps_lock {
-            bindings = <&kp CAPS>;
-            key-positions = <37 36 38>;
+        space {
+            bindings = <&kp SPACE>;
+            key-positions = <19 20>;
         };
 
         enter {
             bindings = <&kp ENTER>;
-            key-positions = <16 15 14>;
+            key-positions = <31 32>;
         };
 
-        space {
-            bindings = <&kp SPACE>;
-            key-positions = <19 20 21>;
-        };
-
-        dot {
-            bindings = <&kp DOT>;
-            key-positions = <16 19>;
-        };
-
-        comma {
-            bindings = <&kp COMMA>;
-            key-positions = <20 15>;
-        };
-
-        dotcomma {
-            bindings = <&kp SEMICOLON>;
-            key-positions = <14 21>;
-        };
-
-        sq {
-            bindings = <&kp SINGLE_QUOTE>;
-            key-positions = <13 22>;
-        };
-
-        lb {
-            bindings = <&kp LEFT_BRACKET>;
-            key-positions = <13 19 16>;
-        };
-
-        rb {
-            bindings = <&kp RIGHT_BRACKET>;
-            key-positions = <13 20 16>;
-        };
-
-        ep {
-            bindings = <&kp EQUAL>;
-            key-positions = <13 21 16>;
-        };
-
-        slash {
-            bindings = <&kp SLASH>;
-            key-positions = <13 19 20 16>;
-        };
-
-        bksl {
-            bindings = <&kp BACKSLASH>;
-            key-positions = <13 20 21 16>;
-        };
-
-        minus {
-            bindings = <&kp MINUS>;
-            key-positions = <13 22 16>;
+        to_layer_numbers {
+            bindings = <&mo 1>;
+            key-positions = <16 15>;
         };
     };
 
