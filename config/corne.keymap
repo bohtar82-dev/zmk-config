@@ -47,73 +47,61 @@
         enter {
             bindings = <&kp ENTER>;
             key-positions = <16 15 14>;
-            layers = <4>;
         };
 
         space {
             bindings = <&kp SPACE>;
             key-positions = <19 20 21>;
-            layers = <4>;
         };
 
         dot {
             bindings = <&kp DOT>;
             key-positions = <16 19>;
-            layers = <4>;
         };
 
         comma {
             bindings = <&kp COMMA>;
             key-positions = <20 15>;
-            layers = <4>;
         };
 
         dotcomma {
             bindings = <&kp SEMICOLON>;
             key-positions = <14 21>;
-            layers = <4>;
         };
 
         sq {
             bindings = <&kp SINGLE_QUOTE>;
             key-positions = <13 22>;
-            layers = <4>;
         };
 
         lb {
             bindings = <&kp LEFT_BRACKET>;
             key-positions = <13 19 16>;
-            layers = <4>;
         };
 
         rb {
             bindings = <&kp RIGHT_BRACKET>;
             key-positions = <13 20 16>;
-            layers = <4>;
         };
 
         ep {
             bindings = <&kp EQUAL>;
             key-positions = <13 21 16>;
-            layers = <4>;
         };
 
         slash {
             bindings = <&kp SLASH>;
             key-positions = <13 19 20 16>;
-            layers = <4>;
         };
 
         bksl {
             bindings = <&kp BACKSLASH>;
             key-positions = <13 20 21 16>;
-            layers = <4>;
         };
 
         minus {
             bindings = <&kp MINUS>;
             key-positions = <13 22 16>;
-            layers = <4>;
         };
     };
 
@@ -171,15 +159,6 @@
 &kp TAB    &kp F6  &kp F7  &kp F8     &kp F9   &kp F10      &kp K_MUTE  &kp C_VOLUME_UP       &kp C_VOLUME_DOWN     &trans  &trans  &trans
 &kp LSHFT  &trans  &trans  &kp LALT   &kp F11  &kp F12      &trans      &kp LEFT_ALT          &kp RALT              &trans  &trans  &kp RSHFT
                            &kp LCTRL  &to 0    &kp SPACE    &kp ENTER   &to 0                 &kp RCTRL
-            >;
-        };
-
-        layer_accord {
-            bindings = <
-&trans  &trans  &trans  &trans     &trans  &trans       &trans     &trans  &trans     &trans  &trans  &trans
-&trans  &kp S   &kp I   &kp A      &kp E   &trans       &trans     &kp T   &kp O      &kp N   &kp H   &trans
-&trans  &trans  &trans  &trans     &trans  &trans       &trans     &trans  &trans     &trans  &trans  &trans
-                        &kp LSHFT  &kp N1  &kp LCTRL    &kp RCTRL  &kp N2  &kp RSHFT
             >;
         };
 
