@@ -182,5 +182,14 @@
                         &kp LSHFT  &kp N1  &kp LCTRL    &kp RCTRL  &kp N2  &kp RSHFT
             >;
         };
+
+        layer_symbols {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans  &trans    &kp MINUS     &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &kp EQUAL     &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &kp ASTERISK  &kp FSLH              &kp BACKSLASH          &trans  &trans  &trans
+                        &trans  &trans  &trans    &trans        &trans                &trans
+            >;
+        };
     };
 };
