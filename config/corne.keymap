@@ -38,6 +38,16 @@
             bindings = <&mo 1>;
             key-positions = <16 15>;
         };
+
+        to_layer_sm {
+            bindings = <&mo 2>;
+            key-positions = <28 27>;
+        };
+
+        to_layer_fn {
+            bindings = <&mo 4>;
+            key-positions = <16 13>;
+        };
     };
 
     keymap {
@@ -73,7 +83,7 @@
             >;
         };
 
-        layer_above {
+        layer_sm {
             // -----------------------------------------------------------------------------------------
             // |       |  F1  |  F2  |  F3  |  F4  |  F5 |            |  F6  |  F7  |  F8  |  F9  |  F10  |   |
             // |       | Prev | Next | Vol - | Vol + | Play/Pause |   |      | LFT | DWN |  UP | RGT |     |     |
@@ -88,21 +98,21 @@
             >;
         };
 
-        layer_fn {
-            bindings = <
-&kp ESC    &kp F1  &kp F2  &kp F3     &kp F4   &kp F5       &kp F7     &kp F8  &kp F9     &kp F10  &trans  &kp BSPC
-&kp TAB    &kp F6  &kp F7  &kp F8     &kp F9   &kp F10      &kp F4     &kp F5  &kp F6     &kp F11  &trans  &trans
-&kp LSHFT  &trans  &trans  &kp LALT   &kp F11  &kp F12      &kp F1     &kp F2  &kp F3     &kp F12  &trans  &kp RSHFT
-                           &kp LCTRL  &to 0    &kp SPACE    &kp ENTER  &to 0   &kp RCTRL
-            >;
-        };
-
         layer_symbols {
             bindings = <
 &trans  &trans  &trans  &trans  &trans  &trans    &kp LC(SEMICOLON)  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &trans         &trans            &trans
 &trans  &trans  &trans  &trans  &trans  &trans    &kp COLON          &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &trans         &trans            &trans
 &trans  &trans  &trans  &trans  &trans  &trans    &kp PERIOD         &kp FSLH              &kp BACKSLASH          &kp LESS_THAN  &kp GREATER_THAN  &trans
                         &trans  &trans  &trans    &trans             &trans                &trans
+            >;
+        };
+
+        layer_fn {
+            bindings = <
+&kp ESC    &kp F1  &kp F2  &kp F3     &kp F4   &kp F5       &kp F7     &kp F8  &kp F9     &kp F10  &trans  &kp BSPC
+&kp TAB    &kp F6  &kp F7  &kp F8     &kp F9   &kp F10      &kp F4     &kp F5  &kp F6     &kp F11  &trans  &trans
+&kp LSHFT  &trans  &trans  &kp LALT   &kp F11  &kp F12      &kp F1     &kp F2  &kp F3     &kp F12  &trans  &kp RSHFT
+                           &kp LCTRL  &to 0    &kp SPACE    &kp ENTER  &to 0   &kp RCTRL
             >;
         };
     };
