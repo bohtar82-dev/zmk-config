@@ -38,59 +38,7 @@
         };
     };
 
-    combos {
-        compatible = "zmk,combos";
-
-        space {
-            bindings = <&kp SPACE>;
-            key-positions = <19 20>;
-        };
-
-        enter {
-            bindings = <&kp ENTER>;
-            key-positions = <31 32>;
-        };
-
-        to_layer_numbers {
-            bindings = <&mo 1>;
-            key-positions = <16 15>;
-        };
-
-        to_layer_symbol {
-            bindings = <&mo 2>;
-            key-positions = <28 27>;
-        };
-
-        to_layer_fn {
-            bindings = <&mo 4>;
-            key-positions = <16 13>;
-        };
-
-        left_ctrl {
-            bindings = <&kp LEFT_CONTROL>;
-            key-positions = <17 16>;
-        };
-
-        right_ctrl {
-            bindings = <&kp RIGHT_CONTROL>;
-            key-positions = <19 18>;
-        };
-
-        left_brace {
-            bindings = <&kp LEFT_BRACKET>;
-            key-positions = <19 32>;
-        };
-
-        rigth_brace {
-            bindings = <&kp RIGHT_BRACKET>;
-            key-positions = <19 8>;
-        };
-
-        to_layer_braces {
-            bindings = <&mo 3>;
-            key-positions = <4 3>;
-        };
-    };
+    combos { compatible = "zmk,combos"; };
 
     keymap {
         compatible = "zmk,keymap";
