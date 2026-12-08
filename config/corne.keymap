@@ -24,6 +24,8 @@
             label = "J_TAP";
             #binding-cells = <0>;
             bindings = <&kp J>, <&kp LEFT_BRACKET>;
+
+            tapping-term-ms = <500>;
         };
 
         m_tap: m_tap {
@@ -31,6 +33,8 @@
             label = "M_TAP";
             #binding-cells = <0>;
             bindings = <&kp M>, <&kp RIGHT_BRACKET>;
+
+            tapping-term-ms = <500>;
         };
     };
 
