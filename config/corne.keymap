@@ -132,10 +132,10 @@
 
         layer_braces {
             bindings = <
-&trans  &trans  &trans  &trans  &trans  &trans    &kp LC(SEMICOLON)  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp PIPE       &trans            &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &kp COLON          &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &trans         &trans            &trans
-&trans  &trans  &trans  &trans  &trans  &trans    &kp PERIOD         &kp FSLH              &kp BACKSLASH          &kp LESS_THAN  &kp GREATER_THAN  &trans
-                        &trans  &trans  &trans    &trans             &trans                &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &kp SEMICOLON  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp PIPE       &trans            &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &kp COLON      &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &trans         &trans            &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &kp PERIOD     &kp FSLH              &kp BACKSLASH          &kp LESS_THAN  &kp GREATER_THAN  &trans
+                        &trans  &trans  &trans    &trans         &trans                &trans
             >;
         };
 
