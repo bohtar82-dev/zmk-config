@@ -65,6 +65,21 @@
             bindings = <&mo 1>;
             key-positions = <38 16>;
         };
+
+        to_layer_functional {
+            bindings = <&mo 4>;
+            key-positions = <38 17>;
+        };
+
+        to_layer_symbol {
+            bindings = <&mo 2>;
+            key-positions = <38 4>;
+        };
+
+        to_layer_braces {
+            bindings = <&mo 3>;
+            key-positions = <38 28>;
+        };
     };
 
     keymap {
