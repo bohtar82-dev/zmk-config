@@ -74,7 +74,7 @@
         };
 
         to_layer_braces {
-            bindings = <&mo 2>;
+            bindings = <&mo 3>;
             key-positions = <40 7>;
             slow-release;
         };
@@ -104,12 +104,17 @@
 
         tab {
             bindings = <&kp TAB>;
-            key-positions = <12 13>;
+            key-positions = <29 28>;
         };
 
         atl_tab {
             bindings = <&kp LA(TAB)>;
-            key-positions = <24 25>;
+            key-positions = <25 26>;
+        };
+
+        q {
+            bindings = <&kp LA(Q)>;
+            key-positions = <16 13>;
         };
     };
 
