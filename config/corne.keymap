@@ -65,24 +65,28 @@
             bindings = <&mo 1>;
             key-positions = <40 19>;
             slow-release;
+            timeout-ms = <5000>;
         };
 
         to_layer_symbol {
             bindings = <&mo 2>;
             key-positions = <40 31>;
             slow-release;
+            timeout-ms = <5000>;
         };
 
         to_layer_braces {
             bindings = <&mo 3>;
             key-positions = <40 7>;
             slow-release;
+            timeout-ms = <5000>;
         };
 
         to_layer_fn {
             bindings = <&mo 4>;
             key-positions = <40 18>;
             slow-release;
+            timeout-ms = <5000>;
         };
 
         left_brace {
