@@ -121,6 +121,26 @@
             bindings = <&kp CAPSLOCK>;
             key-positions = <19 22>;
         };
+
+        page_up {
+            bindings = <&kp PAGE_UP>;
+            key-positions = <4 2>;
+        };
+
+        page_down {
+            bindings = <&kp PAGE_UP>;
+            key-positions = <28 26>;
+        };
+
+        home {
+            bindings = <&kp HOME>;
+            key-positions = <4 1>;
+        };
+
+        end {
+            bindings = <&kp END>;
+            key-positions = <28 25>;
+        };
     };
 
     keymap {
