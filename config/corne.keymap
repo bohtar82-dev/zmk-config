@@ -96,6 +96,21 @@
             key-positions = <31 32>;
             slow-release;
         };
+
+        esc {
+            bindings = <&kp ESCAPE>;
+            key-positions = <0 1>;
+        };
+
+        tab {
+            bindings = <&kp TAB>;
+            key-positions = <12 13>;
+        };
+
+        atl_tab {
+            bindings = <&kp LA(TAB)>;
+            key-positions = <24 25>;
+        };
     };
 
     keymap {
