@@ -84,6 +84,18 @@
             key-positions = <40 18>;
             slow-release;
         };
+
+        left_brace {
+            bindings = <&kp LEFT_BRACKET>;
+            key-positions = <19 20>;
+            slow-release;
+        };
+
+        right_brace {
+            bindings = <&kp RIGHT_BRACKET>;
+            key-positions = <31 32>;
+            slow-release;
+        };
     };
 
     keymap {
@@ -97,10 +109,10 @@
             //                    | GUI | LWR | ALT/ENT |   | HYPER/SPC | BKSP  | RSE |
 
             bindings = <
-&kp ESC    &kp Q  &kp W  &kp E           &kp R      &kp T        &kp Y    &kp U   &kp I            &kp O    &kp P     &kp BSPC
-&kp TAB    &kp A  &kp S  &kp D           &kp F      &kp G        &kp H    &j_tap  &kp K            &kp L    &kp SEMI  &kp SQT
-&kp LSHFT  &kp Z  &kp X  &kp C           &kp V      &kp B        &kp N    &m_tap  &kp COMMA        &kp DOT  &kp FSLH  &kp RSHFT
-                         &kp LEFT_SHIFT  &kp LCTRL  &kp SPACE    &kp RET  &mo 2   &kp RIGHT_SHIFT
+&kp ESC    &kp Q  &kp W  &kp E           &kp R      &kp T        &kp Y    &kp U  &kp I            &kp O    &kp P     &kp BSPC
+&kp TAB    &kp A  &kp S  &kp D           &kp F      &kp G        &kp H    &kp J  &kp K            &kp L    &kp SEMI  &kp SQT
+&kp LSHFT  &kp Z  &kp X  &kp C           &kp V      &kp B        &kp N    &kp M  &kp COMMA        &kp DOT  &kp FSLH  &kp RSHFT
+                         &kp LEFT_SHIFT  &kp LCTRL  &kp SPACE    &kp RET  &mo 2  &kp RIGHT_SHIFT
             >;
         };
 
