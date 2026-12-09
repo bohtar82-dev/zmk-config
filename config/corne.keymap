@@ -113,7 +113,7 @@
         };
 
         q {
-            bindings = <&kp LA(Q)>;
+            bindings = <&kp Q>;
             key-positions = <16 13>;
         };
     };
