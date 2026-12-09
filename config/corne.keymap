@@ -161,7 +161,7 @@
 &kp ESC    &kp Q  &kp W  &kp E           &kp R      &kp T        &kp Y    &kp U  &kp I            &kp O    &kp P     &kp BSPC
 &kp TAB    &kp A  &kp S  &kp D           &kp F      &kp G        &kp H    &kp J  &kp K            &kp L    &kp SEMI  &kp SQT
 &kp LSHFT  &kp Z  &kp X  &kp C           &kp V      &kp B        &kp N    &kp M  &kp COMMA        &kp DOT  &kp FSLH  &kp RSHFT
-                         &kp LEFT_SHIFT  &kp LCTRL  &kp SPACE    &kp RET  &mo 2  &kp RIGHT_SHIFT
+                         &kp LEFT_SHIFT  &kp LCTRL  &kp SPACE    &kp RET  &none  &kp RIGHT_SHIFT
             >;
         };
 
@@ -176,7 +176,7 @@
 &kp ESC    &kp INSERT    &kp HOME  &kp UP          &kp PG_UP      &kp DELETE         &kp N7   &kp N8  &kp N9           &kp N0     &kp UNDERSCORE  &kp BACKSPACE
 &kp TAB    &kp LEFT_WIN  &kp LEFT  &kp DOWN_ARROW  &kp RIGHT      &kp PRINTSCREEN    &kp N4   &kp N5  &kp N6           &kp COMMA  &kp FSLH        &kp BSLH
 &kp LSHFT  &kp LEFT_ALT  &kp END   &kp RIGHT_ALT   &kp PAGE_DOWN  &kp Q              &kp N1   &kp N2  &kp N3           &kp DOT    &kp MINUS       &kp RSHFT
-                                   &kp LEFT_SHIFT  &to 0          &kp SPACE          &kp RET  &mo 2   &kp RIGHT_SHIFT
+                                   &kp LEFT_SHIFT  &to 0          &kp SPACE          &kp RET  &none   &kp RIGHT_SHIFT
             >;
         };
 
