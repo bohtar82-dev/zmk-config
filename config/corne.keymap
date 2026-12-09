@@ -116,6 +116,11 @@
             bindings = <&kp Q>;
             key-positions = <16 13>;
         };
+
+        caps_lock {
+            bindings = <&kp CAPSLOCK>;
+            key-positions = <19 22>;
+        };
     };
 
     keymap {
