@@ -25,7 +25,7 @@
             #binding-cells = <0>;
             bindings = <&kp J>, <&kp LEFT_BRACKET>;
 
-            tapping-term-ms = <500>;
+            tapping-term-ms = <200>;
         };
 
         m_tap: m_tap {
@@ -34,7 +34,7 @@
             #binding-cells = <0>;
             bindings = <&kp M>, <&kp RIGHT_BRACKET>;
 
-            tapping-term-ms = <500>;
+            tapping-term-ms = <200>;
         };
     };
 
