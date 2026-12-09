@@ -78,6 +78,12 @@
             key-positions = <40 7>;
             slow-release;
         };
+
+        to_layer_fn {
+            bindings = <&mo 4>;
+            key-positions = <40 18>;
+            slow-release;
+        };
     };
 
     keymap {
