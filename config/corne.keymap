@@ -66,6 +66,12 @@
             key-positions = <40 19>;
             slow-release;
         };
+
+        to_layer_symbol {
+            bindings = <&mo 2>;
+            key-positions = <40 31>;
+            slow-release;
+        };
     };
 
     keymap {
