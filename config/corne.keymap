@@ -61,34 +61,6 @@
             key-positions = <27 28>;
         };
 
-        to_layer_numbers {
-            bindings = <&mo 1>;
-            key-positions = <40 19>;
-            slow-release;
-            timeout-ms = <5000>;
-        };
-
-        to_layer_symbol {
-            bindings = <&mo 2>;
-            key-positions = <40 31>;
-            slow-release;
-            timeout-ms = <5000>;
-        };
-
-        to_layer_braces {
-            bindings = <&mo 3>;
-            key-positions = <40 7>;
-            slow-release;
-            timeout-ms = <5000>;
-        };
-
-        to_layer_fn {
-            bindings = <&mo 4>;
-            key-positions = <40 18>;
-            slow-release;
-            timeout-ms = <5000>;
-        };
-
         left_brace {
             bindings = <&kp LEFT_BRACKET>;
             key-positions = <19 20>;
@@ -158,10 +130,10 @@
             //                    | GUI | LWR | ALT/ENT |   | HYPER/SPC | BKSP  | RSE |
 
             bindings = <
-&kp ESC    &kp Q  &kp W  &kp E           &kp R      &kp T        &kp Y    &kp U  &kp I            &kp O    &kp P     &kp BSPC
-&kp TAB    &kp A  &kp S  &kp D           &kp F      &kp G        &kp H    &kp J  &kp K            &kp L    &kp SEMI  &kp SQT
-&kp LSHFT  &kp Z  &kp X  &kp C           &kp V      &kp B        &kp N    &kp M  &kp COMMA        &kp DOT  &kp FSLH  &kp RSHFT
-                         &kp LEFT_SHIFT  &kp LCTRL  &kp SPACE    &kp RET  &none  &kp RIGHT_SHIFT
+&kp ESC    &kp Q    &kp W    &kp E           &kp R      &kp T        &kp Y    &kp U  &kp I            &kp O    &kp P     &kp BSPC
+&kp TAB    &lt 4 A  &lt 3 S  &lt (2) LC(D)   &lt 1 F    &kp G        &kp H    &kp J  &kp K            &kp L    &kp SEMI  &kp SQT
+&kp LSHFT  &kp Z    &kp X    &kp C           &kp V      &kp B        &kp N    &kp M  &kp COMMA        &kp DOT  &kp FSLH  &kp RSHFT
+                             &kp LEFT_SHIFT  &kp LCTRL  &kp SPACE    &kp RET  &none  &kp RIGHT_SHIFT
             >;
         };
 
